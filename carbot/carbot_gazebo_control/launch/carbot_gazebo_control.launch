@@ -18,6 +18,7 @@
 
   <include file="$(find carbot_gazebo)/launch/carbot_world.launch">
     <arg name="use_joy" value="$(arg use_joy)"/>
+    <arg name="use_rviz" value="$(arg use_rviz)"/>
   </include>
 
 </launch>
