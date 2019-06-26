@@ -5,7 +5,7 @@
 
     <arg name="x" default="0.0" />
     <arg name="y" default="0.0" />
-    <arg name="z" default="0.0" />
+    <arg name="z" default="0.5" />
     <arg name="roll" default="0.0"/>
     <arg name="pitch" default="0.0"/>
     <arg name="yaw" default="0.0"/>
@@ -21,7 +21,8 @@
        front_right/steer_position_controller
        front_right/wheel_position_controller
        back_left/wheel_position_controller
-       back_right/wheel_position_controller"/>
+       back_right/wheel_position_controller
+       camera_mast/camera_mast_position_controller"/>
 
 
   <!-- Load the URDF into the ROS Parameter Server -->

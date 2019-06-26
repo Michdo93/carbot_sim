@@ -6,7 +6,7 @@
   <arg name="use_robot_pub" default="true"/>
 
   <param name="robot_description"
-    command="$(find xacro)/xacro --inorder '$(find carbot_description)/urdf/carbot.xacro'"/>
+    command="$(find xacro)/xacro --inorder '$(find carbot_description)/urdf/carbot_mod.xacro'"/>
 
   <node name="joint_state_publisher" pkg="joint_state_publisher"
       type="joint_state_publisher">
