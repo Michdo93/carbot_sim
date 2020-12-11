@@ -109,7 +109,7 @@ class CmdVelToJoint():
                 try:
                     fixed_to_base_angle = math.asin(fixed_to_base.transform.translation.x / base_turn_radius)
                 except:
-                    print base_turn_radius, fixed_to_base.transform.translation.x
+                    print("base_turn_radius, fixed_to_base.transform.translation.x")
                     return
                 # spin center relative to fixed axle
                 spin_center_y = base_turn_radius * math.cos(fixed_to_base_angle)
